@@ -1,0 +1,9 @@
+[project]
+name = "roam"
+version = "0.2.0"
+description = "Roam (ro.am) transcript downloader using the official REST API"
+requires-python = ">=3.12"
+dependencies = [
+    "python-dotenv>=1.0",
+    "requests>=2.31",
+]
